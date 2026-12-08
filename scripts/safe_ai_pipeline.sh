@@ -190,7 +190,7 @@ safe_transcribe() {
     local ext="${input_file##*.}"
     ext="$(echo "${ext}" | tr '[:upper:]' '[:lower:]')"
     local valid_exts="mp4 mp3 wav flac ogg webm m4a mkv avi"
-    if echo "${valid_exts}" | grep -qw "${ext}"; then
+    if grep -qw "${ext}" <<< "${valid_exts}"; then
         pass "File type: .${ext}"
     else
         warn "Unusual file extension: .${ext} — transcription may fail"
