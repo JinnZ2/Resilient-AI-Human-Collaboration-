@@ -68,3 +68,5 @@ is the one request, not an additional license condition.
 ## In this repo
 
 This reading layer applies to explicitly CC0-declared materials only. Other repository materials remain under their stated licenses, including the MIT license stated in `LICENSE`.
+
+Dated clarification 2026-12-16: the repository root `LICENSE` is now CC0 1.0 Universal for all owner work (owner decision). Copies obtained earlier keep their earlier terms; see `LICENSE_HISTORY.md`.
